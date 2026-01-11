@@ -1,0 +1,2 @@
+# PEMINJAMAN-GOR-USSC
+gor lap
